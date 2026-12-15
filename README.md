@@ -2,8 +2,8 @@
 
 由 `.github/workflows/fetch-datasets.yml` 在 GitHub runner 上抓取并提交。
 
-- 最近一次运行: 49373165869（cfdc63efc10c10baf8ecc3bf6830df9152b68892）
-- 抓取时间 (UTC): 2026-12-14 19:30:16
+- 最近一次运行: 49672551542（cfdc63efc10c10baf8ecc3bf6830df9152b68892）
+- 抓取时间 (UTC): 2026-12-15 23:20:18
 - 每个数据源一个子目录，`fetch_report.json` 记录发现的链接、文件大小与 sha256
 - 超过 90MB 的文件不在此分支，见仓库 Releases
 
