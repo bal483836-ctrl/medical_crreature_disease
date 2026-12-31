@@ -3,19 +3,19 @@
 [herb]  HERB 2.0（GET /download/file/?file_path=... ，路径来自 bundle 内嵌清单）
 ================================================================
     直链候选 HERB_herb_info.txt
-      失败: http://herb.ac.cn/download/file/?file_path=/data/Web_server/HERB_web/static/download_data/HERB_herb_info.txt  (URLError: <urlopen error [Errno 110] Connection timed out>)
+      OK  HERB_herb_info.txt  (1.66 MB)
     直链候选 HERB_ingredient_info.txt
-      失败: http://herb.ac.cn/download/file/?file_path=/data/Web_server/HERB_web/static/download_data/HERB_ingredient_info.txt  (URLError: <urlopen error [Errno 110] Connection timed out>)
+      OK  HERB_ingredient_info.txt  (12.04 MB)
     直链候选 HERB_target_info.txt
-      失败: http://herb.ac.cn/download/file/?file_path=/data/Web_server/HERB_web/static/download_data/HERB_target_info.txt  (URLError: <urlopen error [Errno 110] Connection timed out>)
+      OK  HERB_target_info.txt  (2.18 MB)
     直链候选 HERB_disease_info.txt
-      失败: http://herb.ac.cn/download/file/?file_path=/data/Web_server/HERB_web/static/download_data/HERB_disease_info.txt  (URLError: <urlopen error [Errno 110] Connection timed out>)
+      OK  HERB_disease_info.txt  (4.69 MB)
     直链候选 HERB_experiment_info.txt
-      失败: http://herb.ac.cn/download/file/?file_path=/data/Web_server/HERB_web/static/download_data/HERB_experiment_info.txt  (URLError: <urlopen error [Errno 110] Connection timed out>)
+      OK  HERB_experiment_info.txt  (0.41 MB)
     直链候选 HERB_reference_info.txt
-      失败: http://herb.ac.cn/download/file/?file_path=/data/Web_server/HERB_web/static/download_data/HERB_reference_info.txt  (URLError: <urlopen error [Errno 110] Connection timed out>)
+      OK  HERB_reference_info.txt  (3.97 MB)
     直链候选 probe2gene.R
-      失败: http://herb.ac.cn/download/file/?file_path=/data/Web_server/HERB_web/static/download_data/probe2gene.R  (URLError: <urlopen error [Errno 110] Connection timed out>)
+      失败: http://herb.ac.cn/download/file/?file_path=/data/Web_server/HERB_web/static/download_data/probe2gene.R  (HTTPError: HTTP Error 404: NOT FOUND)
     共发现 0 个候选链接
 
 ================================================================
@@ -68,12 +68,12 @@
 ================================================================
 汇总
 ================================================================
-  herb         发现   0 链接   0/7 成功                0.00 MB
+  herb         发现   0 链接   6/7 成功               24.95 MB
   tcmid        发现   0 链接   —                     0.00 MB
   tcmsp        发现   0 链接   0/4 成功                0.00 MB
   hit2         发现   0 链接   —                     0.00 MB
   mdipid       发现   0 链接   —                     0.00 MB
   microbetcm   发现   0 链接   —                     0.00 MB
 
-  合计 0 个文件，0.00 MB（总量上限 8000 MB）
+  合计 6 个文件，24.95 MB（总量上限 8000 MB）
   报告: /home/runner/work/_temp/out/fetch_report.json
